@@ -17,7 +17,8 @@ From the bottom up, you need:
 
 ## Tutorials
 
-- [How to Use the New TileMap in Godot 4](https://www.youtube.com/watch?v=tQSL2scuqeU) Good/quick/efficient tutorial that covers the basic workflow to get started in the Godot UI.
+- [How to Use the New TileMap in Godot 4](https://www.youtube.com/watch?v=tQSL2scuqeU) Good/quick/efficient tutorial that covers the basic workflow to get started in the Godot UI, as well as overview of major features.
+- [In Depth TILEMAP Tutorial for Godot 4.3+](https://www.youtube.com/watch?v=ZutpG0_CYrQ) A slower but more in depth/step by step tutorial that covers most of the same topics.
 
 ## Methods and properties
 
