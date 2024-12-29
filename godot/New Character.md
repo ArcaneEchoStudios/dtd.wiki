@@ -7,11 +7,11 @@ Note: Maybe if someone wants to try to follow this we pair the first time? Proba
 	3. Create base image:
 		1. Crash course: [An Aseprite Crash Course In 30 Minutes - YouTube](https://www.youtube.com/watch?v=59Y6OTzNrhk)
 		2. Create a new canvas, right now I'm doing 64x64, rgba, indexed color.
-	5. Create default animation (I do this as a new layer and hide/lock the base image to use as reference)
+	5. Create animation (I do this as a new layer and hide/lock the base image to use as reference)
+		1. Note: Need to standardize on animation "direction" if we want to reuse animations. Eg, default to walking/running/climbing/falling in Godot's "positive" direction (right for X, down for Y), makes it easier to just flip horizontally or play backward for left/up movement.
 		1. Basically following this workflow: [Pixel Art Class - Simple Character Idle Animation - YouTube](https://www.youtube.com/watch?v=vs-ierVdE7I)
 		2. Optional: Other animations
 			1. Note: Workflow wise these can either be other layers or other tags and I'm not sure what the tradeoffs are.
-	6. Tag "Idle" animation
 	7. Make sure animation layers only ones visible
 	8. NOTE: Currently I am making the animations so they "loop"; the last frame is right before returning to the first one. You can also do animation controllers and the looping inside Godot, not sure which is better.
 	9. Export => Sprite Sheet

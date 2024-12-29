@@ -5,15 +5,19 @@ URL: https://github.com/ArcaneEchoStudios/dtd/tree/main/scenes/zombi-runner
 
 ## Description
 
-Inspired by [Lode Runner](https://www.youtube.com/watch?v=72k1ZYp83tc&t=27s) and these [8 pixel sprites](https://www.reddit.com/r/PixelArt/comments/t284bb/ultimaesque_8px_character_sprites/#lightbox).
-
-2d side view.
+## Zombi Runner
 
 Basic game loop:
-- Player run away from zombi.
-- Zombi catch player.
-- Zombi eat player.
-- Game over.
+    * 2d side view.
+    * Player run away from zombi.
+    * Zombi catch player.
+    * Zombi eat player.
+    * Game over.
+
+Inspirations:
+    * [Lode Runner](https://www.youtube.com/watch?v=72k1ZYp83tc&t=27s)
+    * These [8 pixel sprites](https://www.reddit.com/r/PixelArt/comments/t284bb/ultimaesque_8px_character_sprites/#lightbox).
+
 
 Other features:
 - Simple AI for zombi, either wander or chase player when seen.
